@@ -14,13 +14,13 @@ let Order = {
   Product_type : "Camera",
   Date : "2024-06-01",
   Status : "Processing",
-
   customerID: "001"
 };
 
 let Transaction = {
   Product_ID: "PROD456",
   CustomerID: "001",
+  transaction_ID : "TXN789",
   transaction_amount: 1200,
   transaction_date: "2024-06-01",
   transaction_status: "Completed",
