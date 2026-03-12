@@ -1,4 +1,4 @@
-07_order_items.sql
+
 -- Clear existing data to prevent duplication
 TRUNCATE TABLE OrderItems RESTART IDENTITY CASCADE;
 
